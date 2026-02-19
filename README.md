@@ -1,0 +1,1 @@
+npx awwmotion add [filename]
